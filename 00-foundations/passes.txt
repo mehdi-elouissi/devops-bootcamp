@@ -1,0 +1,18 @@
+LEVEL 0  :  username: bandit0,  password: bandit0
+LEVEL 1  :  username: bandit1,  password: 6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR
+LEVEL 2  :  username: bandit2,  password: PK8fYLZg2hnHSz83plBL1iEPKdD3QToB
+LEVEL 3  :  username: bandit3,  password: 7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME
+LEVEL 4  :  username: bandit4,  password: xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq
+LEVEL 5  :  username: bandit5,  password: 6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG
+LEVEL 6  :  username: bandit6,  password: pXa26xhMWaC2SvDotA4r9EgZkulOeSBW
+LEVEL 7  :  username: bandit7,  password: Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3
+LEVEL 8  :  username: bandit8,  password: VR1ljMayciFxbnUokuQmJFw6QC9VKtub
+LEVEL 9  :  username: bandit9,  password: EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl
+LEVEL 10 :  username: bandit10, password: B0s2khmbT9u0geKuOoVGW3JZKhndE3BG
+LEVEL 11 :  username: bandit11, password: pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro
+LEVEL 12 :  username: bandit12, password: GROozWPO8QyN0mGrjUkID0WCYkZiQxrN
+LEVEL 13 :  username: bandit13, password: qQYQiHOBPR8zR61qxYqX45quvihF2uzk
+LEVEL 14 :  username: bandit14, password: aaWecNkG4FhxJQxz07uiwzVP6bJiYS65
+LEVEL 15 :  username: bandit15, password: pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7
+LEVEL 16 :  username: bandit16, password: kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V
+LEVEL 17 :  username: bandit17, password: ssh key
