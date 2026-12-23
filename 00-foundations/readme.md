@@ -1,11 +1,14 @@
 # Foundations
+
 Here I am working on Linux commands and getting deep in them.
 
 My choice was to start with the book of **The Linux Command Line, 7th Internet Edition**
 and then I started playing **OverTheWire** levels, I am stopping at level 20 for now so I can move to different aspects and touch more commands along the learning path.
 
+For the first 20 levels you can find the passwords I found [here](passes.txt).
+
 ## Linux commands that I found helpful in the first 20 bandit level are:
-```
+
 - **find** and its argument and learned how to find by user,by group, by owner, by size, setui programs, modified date, hiding errors.
 - **cat, file, strings, head, wc, reset** this commands are for reading and inspecting files
 - **grep** to search for files and its arguments like ignoring cases, line numbers and so on.
@@ -16,10 +19,8 @@ and then I started playing **OverTheWire** levels, I am stopping at level 20 for
 
 and **SSH** commands of course.
 
-```
-
-
 ## System Report bash script
+
 In DevOps, monitoring is important, so I started the journey with a bash script that execute some linux commands
 
 You will find the script under the name ``sysreport.sh`
@@ -31,8 +32,8 @@ Some usage examples:
 ./sysreport.sh; echo "exit code: $?" => This will give you exit code of 0 if everything is okay.
 You can change threshold like this: ./sysreport.sh 60 ; here the script will compare to a 60% of threshold and gives you warnings if the disk usage for example attended the 60%.
 
-
 Example of output:
+
 ```
 System report for lab, 2026-12-22 12:18
 Disk threshold: 80%
@@ -62,19 +63,17 @@ Disk usage of /: 14%
     628 root     multipathd       0.0  0.4
 
 === LISTENING PORTS ===
-Netid       State        Recv-Q       Send-Q                    Local Address:Port               Peer Address:Port       
-udp         UNCONN       0            0                            127.0.0.54:53                      0.0.0.0:*          
-udp         UNCONN       0            0                         127.0.0.53%lo:53                      0.0.0.0:*          
-udp         UNCONN       0            0                  192.168.252.3%enp0s1:68                      0.0.0.0:*          
-udp         UNCONN       0            0                             127.0.0.1:323                     0.0.0.0:*          
-udp         UNCONN       0            0                                 [::1]:323                        [::]:*          
-tcp         LISTEN       0            4096                         127.0.0.54:53                      0.0.0.0:*          
-tcp         LISTEN       0            4096                      127.0.0.53%lo:53                      0.0.0.0:*          
-tcp         LISTEN       0            4096                            0.0.0.0:22                      0.0.0.0:*          
-tcp         LISTEN       0            4096                               [::]:22                         [::]:*          
+Netid       State        Recv-Q       Send-Q                    Local Address:Port               Peer Address:Port
+udp         UNCONN       0            0                            127.0.0.54:53                      0.0.0.0:*
+udp         UNCONN       0            0                         127.0.0.53%lo:53                      0.0.0.0:*
+udp         UNCONN       0            0                  192.168.252.3%enp0s1:68                      0.0.0.0:*
+udp         UNCONN       0            0                             127.0.0.1:323                     0.0.0.0:*
+udp         UNCONN       0            0                                 [::1]:323                        [::]:*
+tcp         LISTEN       0            4096                         127.0.0.54:53                      0.0.0.0:*
+tcp         LISTEN       0            4096                      127.0.0.53%lo:53                      0.0.0.0:*
+tcp         LISTEN       0            4096                            0.0.0.0:22                      0.0.0.0:*
+tcp         LISTEN       0            4096                               [::]:22                         [::]:*
 
 === RESULT ===
 OK: disk usage 14% is below the 80% threshold
 ```
-
-
