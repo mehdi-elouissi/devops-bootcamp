@@ -16,3 +16,6 @@ LEVEL 14 :  username: bandit14, password: aaWecNkG4FhxJQxz07uiwzVP6bJiYS65
 LEVEL 15 :  username: bandit15, password: pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7
 LEVEL 16 :  username: bandit16, password: kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V
 LEVEL 17 :  username: bandit17, password: ssh key
+LEVEL 18 :  username: bandit18, password: OQxXZjELndr90zuhOTDYBEomI0SZITXI
+LEVEL 19 :  username: bandit19, password: KpsOfPkcP7i1FlIExk2QEjyt6dw8dxZI
+LEVEL 20 :  username: bandit20, password: 4pIjcunZ0fK2vmp3IwfG8Vf7VhxD6pOA
